@@ -3,7 +3,7 @@ title: sobre mi
 slug: about
 name: "Eduardo Alsina"
 designation: "Desarrollador Web & Multiplataforma"
-location: Málaga, Andalucia - España 29007
+location: Tarragona, Cataluña - España 43001
 pronouns: "Freelancer"
 website: "https://www.eduardoalsina.com/"
 ---
