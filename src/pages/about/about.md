@@ -3,7 +3,7 @@ title: sobre mi
 slug: about
 name: "Eduardo Alsina"
 designation: "Desarrollador Web & Multiplataforma"
-location: Tarragona, Cataluña - España 43001
+location: Tarragona, Cataluña - España
 pronouns: "Freelancer"
 website: "https://www.eduardoalsina.com/"
 ---
